@@ -15,3 +15,6 @@ declare module '*.module.scss' {
   const classes: { [key: string]: string };
   export default classes;
 }
+
+// JU Design System 类型声明
+declare module '@ju/styles';

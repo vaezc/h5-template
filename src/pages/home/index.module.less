@@ -3,9 +3,9 @@
 
 .mobileContainer {
   padding: 20px;
-  background: #000000;
+  background: var(--color-bg-primary);
   min-height: 100vh;
-  color: white;
+  color: var(--color-text-primary);
 
   .header {
     text-align: center;
@@ -24,7 +24,7 @@
   }
 
   .testCard {
-    background: rgba(255, 255, 255, 0.1);
+    background: var(--color-bg-secondary);
     border-radius: 12px;
     padding: 20px;
     margin-bottom: 20px;
@@ -34,7 +34,7 @@
       font-size: 18px;
       font-weight: 600;
       margin-bottom: 15px;
-      color: #fff;
+      color: var(--color-text-primary);
     }
 
     .cardContent {
@@ -151,11 +151,38 @@
     position: fixed;
     top: 10px;
     right: 10px;
-    background: rgba(0, 0, 0, 0.8);
-    color: white;
+    background: var(--color-bg-tertiary, rgba(0, 0, 0, 0.8));
+    color: var(--color-text-inverse, white);
     padding: 8px 12px;
     border-radius: 6px;
     font-size: 12px;
     z-index: 1000;
+  }
+
+  .themeToggle {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: var(--color-bg-tertiary, rgba(0, 0, 0, 0.8));
+    color: var(--color-text-inverse, white);
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    z-index: 1000;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: var(--color-bg-hover, rgba(0, 0, 0, 0.9));
+      transform: scale(1.05);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
   }
 }

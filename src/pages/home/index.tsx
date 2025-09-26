@@ -1,8 +1,10 @@
 import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import styles from "./index.module.less";
+import { useTheme } from "@/hooks/useTheme";
 
 const Home: React.FC = () => {
+  const { toggleTheme, isDark } = useTheme();
   const [viewportInfo, setViewportInfo] = useState({
     width: window.innerWidth,
     height: window.innerHeight,
@@ -20,16 +22,17 @@ const Home: React.FC = () => {
     return () => window.removeEventListener("resize", handleResize);
   }, []);
 
-  const handleButtonClick = () => {
-    alert("按钮点击测试 - 检查交互区域大小");
-  };
-
   return (
     <div className={styles.mobileContainer}>
       {/* 视口信息显示 */}
       <div className={styles.viewportInfo}>
         {viewportInfo.width}x{viewportInfo.height}
       </div>
+
+      {/* 主题切换按钮 */}
+      <button className={styles.themeToggle} onClick={toggleTheme}>
+        {isDark ? "🌙" : "☀️"} {isDark ? "Dark" : "Light"}
+      </button>
 
       <div className={styles.header}>
         <h1 className={styles.title}>移动端首页</h1>
@@ -77,6 +80,17 @@ const Home: React.FC = () => {
         </div>
       </div>
 
+      {/* 主题切换测试 */}
+      <div className={styles.testCard}>
+        <h2 className={styles.cardTitle}>🎨 主题切换测试</h2>
+        <div className={styles.cardContent}>
+          <p>• 当前主题：{isDark ? "深色模式" : "浅色模式"}</p>
+          <p>• 点击右上角按钮切换主题</p>
+          <p>• 主题设置会自动保存到本地存储</p>
+          <p>• 支持跟随系统主题偏好</p>
+        </div>
+      </div>
+
       {/* 使用说明 */}
       <div className={styles.testCard}>
         <h2 className={styles.cardTitle}>💡 使用说明</h2>
@@ -96,7 +110,7 @@ const Home: React.FC = () => {
           <Link
             to="/detail"
             style={{
-              color: "#fff",
+              color: "var(--color-text-primary)",
               textDecoration: "underline",
               fontSize: "16px",
               fontWeight: "500",

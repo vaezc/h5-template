@@ -1,14 +1,14 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import styles from './index.module.less';
+import React from "react";
+import { Link } from "react-router-dom";
+import styles from "./index.module.less";
 
 const Detail: React.FC = () => {
   const handlePrimaryAction = () => {
-    alert('主要操作被点击');
+    alert("主要操作被点击");
   };
 
   const handleSecondaryAction = () => {
-    alert('次要操作被点击');
+    alert("次要操作被点击");
   };
 
   return (
@@ -24,20 +24,18 @@ const Detail: React.FC = () => {
 
       {/* 基本信息 */}
       <div className={styles.contentCard}>
-        <h2 className={styles.cardTitle}>
-          📱 基本信息
-        </h2>
+        <h2 className={styles.cardTitle}>📱 基本信息</h2>
         <div className={styles.cardContent}>
-          <p>这是一个移动端详情页面的示例，展示了完整的响应式设计和交互功能。</p>
+          <p>
+            这是一个移动端详情页面的示例，展示了完整的响应式设计和交互功能。
+          </p>
           <p>页面采用了现代化的移动端设计风格，包含了常见的详情页面元素。</p>
         </div>
       </div>
 
       {/* 图片展示 */}
       <div className={styles.contentCard}>
-        <h2 className={styles.cardTitle}>
-          🖼️ 图片展示
-        </h2>
+        <h2 className={styles.cardTitle}>🖼️ 图片展示</h2>
         <div className={styles.imageSection}>
           <div className={styles.imageGrid}>
             <div className={styles.imageItem}>图片 1</div>
@@ -50,9 +48,7 @@ const Detail: React.FC = () => {
 
       {/* 详细参数 */}
       <div className={styles.contentCard}>
-        <h2 className={styles.cardTitle}>
-          📋 详细参数
-        </h2>
+        <h2 className={styles.cardTitle}>📋 详细参数</h2>
         <div className={styles.infoList}>
           <div className={styles.infoItem}>
             <span className={styles.label}>型号</span>
@@ -75,9 +71,7 @@ const Detail: React.FC = () => {
 
       {/* 技术规格 */}
       <div className={styles.contentCard}>
-        <h2 className={styles.cardTitle}>
-          ⚙️ 技术规格
-        </h2>
+        <h2 className={styles.cardTitle}>⚙️ 技术规格</h2>
         <div className={styles.specs}>
           <div className={styles.specItem}>
             <div className={styles.specTitle}>前端框架</div>
@@ -104,10 +98,16 @@ const Detail: React.FC = () => {
 
       {/* 操作按钮 */}
       <div className={styles.actionButtons}>
-        <button className={`${styles.button} ${styles.secondary}`} onClick={handleSecondaryAction}>
+        <button
+          className={`${styles.button} ${styles.secondary}`}
+          onClick={handleSecondaryAction}
+        >
           收藏
         </button>
-        <button className={`${styles.button} ${styles.primary}`} onClick={handlePrimaryAction}>
+        <button
+          className={`${styles.button} ${styles.primary}`}
+          onClick={handlePrimaryAction}
+        >
           立即使用
         </button>
       </div>

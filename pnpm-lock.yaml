@@ -8,6 +8,12 @@ importers:
 
   .:
     dependencies:
+      '@ju/icons':
+        specifier: ^9.0.0
+        version: 9.0.0(react@19.1.1)
+      '@ju/styles':
+        specifier: ^2.0.21
+        version: 2.0.21
       react:
         specifier: ^19.1.1
         version: 19.1.1
@@ -54,9 +60,9 @@ importers:
       postcss:
         specifier: ^8.5.6
         version: 8.5.6
-      postcss-px-to-viewport:
-        specifier: ^1.1.1
-        version: 1.1.1
+      postcss-px-to-viewport-8-plugin:
+        specifier: ^1.2.5
+        version: 1.2.5
       typescript:
         specifier: ~5.8.3
         version: 5.8.3
@@ -278,6 +284,14 @@ packages:
   '@humanwhocodes/retry@0.4.3':
     resolution: {integrity: sha512-bV0Tgo9K4hfPCek+aMAn81RppFKv2ySDQeMoSZuvTASywNTnVJCArCZE2FWqpvIatKu7VMRLWlR1EazvVhDyhQ==}
     engines: {node: '>=18.18'}
+
+  '@ju/icons@9.0.0':
+    resolution: {integrity: sha512-XXkXc4g1T8Y17/iafHu0HFnZ4JF8CGN36xiUZA4cFwacECGgO5kfKqFtRIbUf+PaytPevt311h4wnR3vaMUO0g==}
+    peerDependencies:
+      react: '>=16.8.0'
+
+  '@ju/styles@2.0.21':
+    resolution: {integrity: sha512-uzE+Vqlj8rWgpkbpBq1Wy2TY+HlTpY9vHRPoaro5U3qI5FY6h0phU6/vrNnWmFehEXQ6VischSPY+sl8xY5UzQ==}
 
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
@@ -977,8 +991,8 @@ packages:
     resolution: {integrity: sha512-uB80kBFb/tfd68bVleG9T5GGsGPjJrLAUpR5PZIrhBnIaRTQRjqdJSsIKkOP6OAIFbj7GOrcudc5pNjZ+geV2g==}
     engines: {node: '>=6'}
 
-  postcss-px-to-viewport@1.1.1:
-    resolution: {integrity: sha512-2x9oGnBms+e0cYtBJOZdlwrFg/mLR4P1g2IFu7jYKvnqnH/HLhoKyareW2Q/x4sg0BgklHlP1qeWo2oCyPm8FQ==}
+  postcss-px-to-viewport-8-plugin@1.2.5:
+    resolution: {integrity: sha512-+yc69+q/euV7iKh5fGXY6C/lpepmVx2DGFHeYj5BpzIFyBBpdACDjZyrZ8AV0kCg+J0bplBv4ZA1QTzgaK0rGg==}
 
   postcss-value-parser@4.2.0:
     resolution: {integrity: sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==}
@@ -1320,6 +1334,12 @@ snapshots:
   '@humanwhocodes/module-importer@1.0.1': {}
 
   '@humanwhocodes/retry@0.4.3': {}
+
+  '@ju/icons@9.0.0(react@19.1.1)':
+    dependencies:
+      react: 19.1.1
+
+  '@ju/styles@2.0.21': {}
 
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
@@ -1990,10 +2010,9 @@ snapshots:
   pify@4.0.1:
     optional: true
 
-  postcss-px-to-viewport@1.1.1:
+  postcss-px-to-viewport-8-plugin@1.2.5:
     dependencies:
       object-assign: 4.1.1
-      postcss: 8.5.6
 
   postcss-value-parser@4.2.0: {}
 

@@ -1,7 +1,9 @@
+import pxToViewport from 'postcss-px-to-viewport-8-plugin';
+import autoprefixer from 'autoprefixer';
+
 export default {
-  plugins: {
-    autoprefixer: {},
-    'postcss-px-to-viewport': {
+  plugins: [
+    pxToViewport({
       // 设计稿宽度，通常为 375px (iPhone SE) 或 390px (iPhone 12)
       viewportWidth: 375,
       // 设计稿高度，一般可以不指定
@@ -30,6 +32,8 @@ export default {
       landscapeUnit: 'vw',
       // 横屏时使用的视口宽度
       landscapeWidth: 568
-    }
-  }
+    }),
+    // Autoprefixer 插件
+    autoprefixer()
+  ]
 };
