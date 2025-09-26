@@ -1,9 +1,7 @@
 import { createBrowserRouter } from 'react-router-dom';
 import type { RouteObject } from 'react-router-dom';
-import Home from '../pages/Home';
-import About from '../pages/About';
-import Contact from '../pages/Contact';
-import NotFound from '../pages/NotFound';
+import Home from '@/pages/home';
+import Detail from '@/pages/detail';
 
 // 路由配置
 export const routes: RouteObject[] = [
@@ -12,16 +10,12 @@ export const routes: RouteObject[] = [
     element: <Home />,
   },
   {
-    path: '/about',
-    element: <About />,
-  },
-  {
-    path: '/contact',
-    element: <Contact />,
+    path: '/detail',
+    element: <Detail />,
   },
   {
     path: '*',
-    element: <NotFound />,
+    element: <Home />, // 404 重定向到首页
   },
 ];
 

@@ -1,0 +1,161 @@
+// 移动端响应式测试样式
+// px 将会被 PostCSS 自动转换为 vw
+
+.mobileContainer {
+  padding: 20px;
+  background: #000000;
+  min-height: 100vh;
+  color: white;
+
+  .header {
+    text-align: center;
+    margin-bottom: 30px;
+
+    .title {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      opacity: 0.8;
+    }
+  }
+
+  .testCard {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+
+    .cardTitle {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    .cardContent {
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+  }
+
+  .dimensionTest {
+    .box {
+      width: 100px;
+      height: 100px;
+      background: #ff6b6b;
+      border-radius: 8px;
+      margin: 10px auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .flexContainer {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 20px;
+
+      .flexItem {
+        width: 80px;
+        height: 60px;
+        background: #4ecdc4;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 12px;
+      }
+    }
+  }
+
+  .spacingTest {
+    .item {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 15px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .buttonTest {
+    .button {
+      width: 200px;
+      height: 44px;
+      background: #ff6b6b;
+      color: white;
+      border: none;
+      border-radius: 22px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      margin: 10px auto;
+      display: block;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: #ff5252;
+        transform: translateY(-2px);
+      }
+
+      &:active {
+        transform: translateY(0);
+      }
+    }
+
+    .smallButton {
+      width: 120px;
+      height: 32px;
+      font-size: 14px;
+      border-radius: 16px;
+      margin: 5px;
+    }
+  }
+
+  .textTest {
+    .largeText {
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .mediumText {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .smallText {
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+
+    .tinyText {
+      font-size: 12px;
+      opacity: 0.7;
+    }
+  }
+
+  .viewportInfo {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    z-index: 1000;
+  }
+}

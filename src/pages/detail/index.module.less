@@ -1,0 +1,178 @@
+// 详情页样式
+.detailContainer {
+  padding: 20px;
+  background: #f5f7fa;
+  min-height: 100vh;
+  color: #333;
+
+  .header {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+    .backButton {
+      display: flex;
+      align-items: center;
+      color: #666;
+      text-decoration: none;
+      font-size: 14px;
+      margin-bottom: 16px;
+
+      &:hover {
+        color: #1890ff;
+      }
+    }
+
+    .title {
+      font-size: 24px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0 0 8px 0;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #666;
+      margin: 0;
+    }
+  }
+
+  .contentCard {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+
+    .cardTitle {
+      font-size: 18px;
+      font-weight: 600;
+      color: #1a1a1a;
+      margin: 0 0 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cardContent {
+      line-height: 1.6;
+      color: #555;
+
+      p {
+        margin: 0 0 12px 0;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+
+  .imageSection {
+    .imageGrid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+
+      .imageItem {
+        aspect-ratio: 1;
+        background: #f0f2f5;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #999;
+        font-size: 12px;
+      }
+    }
+  }
+
+  .infoList {
+    .infoItem {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0f0;
+
+      &:last-child {
+        border-bottom: none;
+      }
+
+      .label {
+        color: #666;
+        font-size: 14px;
+      }
+
+      .value {
+        color: #1a1a1a;
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .actionButtons {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+
+    .button {
+      flex: 1;
+      height: 44px;
+      border: none;
+      border-radius: 22px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &.primary {
+        background: #1890ff;
+        color: white;
+
+        &:hover {
+          background: #40a9ff;
+        }
+      }
+
+      &.secondary {
+        background: #f5f7fa;
+        color: #1890ff;
+        border: 1px solid #d9d9d9;
+
+        &:hover {
+          border-color: #1890ff;
+        }
+      }
+    }
+  }
+
+  .specs {
+    .specItem {
+      background: #f8f9fa;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 8px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .specTitle {
+        font-size: 14px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-bottom: 4px;
+      }
+
+      .specValue {
+        font-size: 13px;
+        color: #666;
+      }
+    }
+  }
+}
