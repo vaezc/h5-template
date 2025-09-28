@@ -3,7 +3,21 @@
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- WebView 优化的 viewport 设置 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <!-- 禁用电话号码自动识别 -->
+    <meta name="format-detection" content="telephone=no" />
+    <!-- 禁用邮箱自动识别 -->
+    <meta name="format-detection" content="email=no" />
+    <!-- 禁用地址自动识别 -->
+    <meta name="format-detection" content="address=no" />
+    <!-- iOS Safari 相关设置 -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <!-- 防止页面缓存 -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
     <title>mobile-template</title>
   </head>
   <body>
