@@ -2,6 +2,7 @@ import React, { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import styles from "./index.module.less";
 import { useTheme } from "@/hooks/useTheme";
+import { userApi } from "@/request/modules";
 
 const Home: React.FC = () => {
   const { toggleTheme, isDark } = useTheme();
@@ -9,6 +10,24 @@ const Home: React.FC = () => {
     width: window.innerWidth,
     height: window.innerHeight,
   });
+  const [loading, setLoading] = useState(false);
+
+  // 获取用户列表
+  const getUserList = async () => {
+    setLoading(true);
+    try {
+      const response = await userApi.getUserList({
+        page: 1,
+        size: 10,
+        keyword: ''
+      });
+      console.log('用户列表:', response.data);
+    } catch (error) {
+      console.error('获取用户列表失败:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
 
   useEffect(() => {
     const handleResize = () => {
@@ -100,6 +119,30 @@ const Home: React.FC = () => {
           <p>• 调整浏览器窗口大小查看响应式效果</p>
           <p>• 使用开发者工具模拟不同设备</p>
           <p>• 右上角显示当前视口尺寸</p>
+        </div>
+      </div>
+
+      {/* API 请求测试 */}
+      <div className={styles.testCard}>
+        <h2 className={styles.cardTitle}>🌐 API 请求测试</h2>
+        <div className={styles.cardContent}>
+          <button
+            onClick={getUserList}
+            disabled={loading}
+            style={{
+              padding: "10px 20px",
+              backgroundColor: "var(--color-primary)",
+              color: "white",
+              border: "none",
+              borderRadius: "5px",
+              cursor: loading ? "not-allowed" : "pointer"
+            }}
+          >
+            {loading ? "加载中..." : "获取用户列表"}
+          </button>
+          <p style={{ marginTop: "10px", fontSize: "14px", color: "var(--color-text-secondary)" }}>
+            点击按钮查看控制台输出
+          </p>
         </div>
       </div>
 

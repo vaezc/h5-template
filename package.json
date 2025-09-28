@@ -12,6 +12,7 @@
   "dependencies": {
     "@ju/icons": "^9.0.0",
     "@ju/styles": "^2.0.21",
+    "axios": "^1.12.2",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
     "react-router-dom": "^7.9.2"
