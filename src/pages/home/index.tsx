@@ -19,11 +19,11 @@ const Home: React.FC = () => {
       const response = await userApi.getUserList({
         page: 1,
         size: 10,
-        keyword: ''
+        keyword: "",
       });
-      console.log('用户列表:', response.data);
+      console.log("用户列表:", response.data);
     } catch (error) {
-      console.error('获取用户列表失败:', error);
+      console.error("获取用户列表失败:", error);
     } finally {
       setLoading(false);
     }
@@ -54,7 +54,7 @@ const Home: React.FC = () => {
       </button>
 
       <div className={styles.header}>
-        <h1 className={styles.title}>移动端首页</h1>
+        <h1 className={styles.title}>移动端首页2</h1>
         <p className={styles.subtitle}>Mobile App Homepage</p>
       </div>
 
@@ -135,12 +135,18 @@ const Home: React.FC = () => {
               color: "white",
               border: "none",
               borderRadius: "5px",
-              cursor: loading ? "not-allowed" : "pointer"
+              cursor: loading ? "not-allowed" : "pointer",
             }}
           >
             {loading ? "加载中..." : "获取用户列表"}
           </button>
-          <p style={{ marginTop: "10px", fontSize: "14px", color: "var(--color-text-secondary)" }}>
+          <p
+            style={{
+              marginTop: "10px",
+              fontSize: "14px",
+              color: "var(--color-text-secondary)",
+            }}
+          >
             点击按钮查看控制台输出
           </p>
         </div>
